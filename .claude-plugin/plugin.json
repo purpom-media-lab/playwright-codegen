@@ -1,0 +1,10 @@
+{
+  "name": "playwright-codegen",
+  "description": "Playwright のテストコードを生成するプラグイン。E2Eテスト、APIテスト、認証、モック、Page Object Model などのパターンに対応。",
+  "version": "1.0.0",
+  "author": {
+    "name": "purpom-media-lab"
+  },
+  "repository": "https://github.com/purpom-media-lab/BMG1",
+  "keywords": ["playwright", "e2e", "testing", "codegen"]
+}
